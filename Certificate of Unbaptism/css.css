@@ -1,0 +1,35 @@
+:root {
+  * {
+    box-sizing: border-box;
+  }
+}
+
+h1 {
+  text-align: center;
+  font-size: 12vh;
+  margin-top: 0;
+}
+
+main {
+  @media print {
+    width: 11in;
+    height: 8.5in;
+  }
+  margin-inline: auto;
+}
+
+section {
+  border: 0.5em double #000;
+  margin-top: 8rem;
+
+  & > img {
+    height: 15em;
+    margin-left: calc(50vw - 7.5em);
+    margin-top: -8rem;
+  }
+}
+
+p {
+  font-size: 21pt;
+  font-variant: small-caps;
+}

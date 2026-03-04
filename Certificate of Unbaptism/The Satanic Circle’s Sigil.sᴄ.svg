@@ -2,17 +2,22 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   viewBox="0 0 826.05399 826.05399"
+   viewBox="0 0 785.32462 785.32462"
    version="1.1"
    inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
-   sodipodi:docname="Satanic Circle’s Sigil.sᴄ.svg"
+   sodipodi:docname="The Satanic Circle’s Sigil.sᴄ.svg"
+   inkscape:export-filename="/home/dys/Documents/Satanic Circle’s Sigil.sᴄ.png"
+   inkscape:export-xdpi="119.00433"
+   inkscape:export-ydpi="119.00433"
+   width="785.32465"
+   height="785.32465"
+   xml:space="preserve"
    id="svg1"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
      id="namedview1"
      pagecolor="#ffffff"
      bordercolor="#000000"
@@ -23,78 +28,63 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="in"
      inkscape:zoom="0.88388348"
-     inkscape:cx="-513.07668"
-     inkscape:cy="247.77022"
+     inkscape:cx="-170.27131"
+     inkscape:cy="317.91521"
      inkscape:window-width="3440"
      inkscape:window-height="1361"
      inkscape:window-x="0"
      inkscape:window-y="282"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g8" />
-  <defs
-     id="defs1">
-    <filter
+     inkscape:current-layer="g8" /><defs
+     id="defs1"><filter
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter8"
        x="-0.087699232"
        y="-0.087699232"
        width="1.1753985"
-       height="1.1753985">
-      <feGaussianBlur
+       height="1.1753985"><feGaussianBlur
          inkscape:collect="always"
          stdDeviation="1.6679954"
-         id="feGaussianBlur8" />
-    </filter>
-  </defs>
-  <g
+         id="feGaussianBlur8" /></filter></defs><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(6.5353798,7.3952795)">
-    <g
+     transform="translate(-13.829294,-12.969395)"><g
        id="g7"
-       transform="matrix(3.9583905,0,0,3.9583905,-2207.061,-762.42045)">
-      <g
+       transform="matrix(3.9583905,0,0,3.9583905,-2207.061,-762.42045)"><g
          id="g8"
-         transform="matrix(1.4723445,0,0,1.4723445,-380.30826,-155.44911)">
-        <circle
-           style="opacity:1;fill:none;stroke:#280a0a;stroke-width:9.984;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         transform="matrix(1.4723445,0,0,1.4723445,-380.30826,-155.44911)"><circle
+           style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#280a0a;stroke-width:9.984;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            id="path1"
            cx="706.73993"
            cy="305.99612"
-           r="65.87603" />
-        <path
+           r="62.381817" /><path
            style="opacity:1;fill:none;stroke:#351010;stroke-width:5.084;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            d="m 707.61446,347.88897 23,-75.8 -63.4,47.8 79.2,0.8 -63.8,-48.6 z"
-           id="path2" />
-        <circle
+           id="path2" /><circle
            style="opacity:1;fill:none;stroke:#390d0d;stroke-width:2.184;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            id="path3"
            cx="707.21448"
            cy="306.48898"
-           r="38.400002" />
-        <circle
+           r="38.400002" /><circle
            style="opacity:1;fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:8.45625;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:0.813948;paint-order:stroke fill markers;filter:url(#filter8)"
            id="path8"
            cx="706.87231"
            cy="306.51694"
-           r="46.929226" />
-        <circle
+           r="46.929226" /><circle
            style="opacity:1;fill:none;stroke:#700202;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:0.161642;paint-order:stroke fill markers"
            id="path4"
            cx="706.71454"
            cy="306.18896"
-           r="45.5" />
-        <text
+           r="45.5" /><text
            xml:space="preserve"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.8524px;line-height:1;font-family:Allegrand;-inkscape-font-specification:'Allegrand, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;letter-spacing:0px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#000000;stroke:#250707;stroke-width:1.304;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            id="text4"
            transform="rotate(45.296045,706.78229,306.27243)"><textPath
              xlink:href="#path4"
              id="textPath4"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.8524px;font-family:Allegrand;-inkscape-font-specification:'Allegrand, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;word-spacing:1px;stroke:#250707;stroke-width:1.304;stroke-dasharray:none;stroke-opacity:1">The Satanic Cicrle • The Satanic Circle •</textPath></text>
-        <text
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.8524px;font-family:Allegrand;-inkscape-font-specification:'Allegrand, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;word-spacing:1px;stroke:#250707;stroke-width:1.304;stroke-dasharray:none;stroke-opacity:1">The Satanic Cicrle • The Satanic Circle •</textPath></text><text
            xml:space="preserve"
            style="font-size:9.38079px;line-height:1;font-family:Bromton;-inkscape-font-specification:'Bromton, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#000000;stroke:#700202;stroke-width:0.450277;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            x="695.3465"
@@ -104,8 +94,7 @@
              id="tspan5"
              x="695.3465"
              y="293.79663"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.38079px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;stroke-width:0.450277">S</tspan></text>
-        <text
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.38079px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;stroke-width:0.450277">S</tspan></text><text
            xml:space="preserve"
            style="font-size:10.2326px;line-height:1;font-family:Bromton;-inkscape-font-specification:'Bromton, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#000000;stroke:#700202;stroke-width:0.491165;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            x="740.82269"
@@ -116,13 +105,8 @@
              id="tspan6"
              x="740.82269"
              y="219.52448"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.2326px;font-family:'Classical Typeface';-inkscape-font-specification:'Classical Typeface, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.491165">C</tspan></text>
-        <path
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.2326px;font-family:'Classical Typeface';-inkscape-font-specification:'Classical Typeface, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.491165">C</tspan></text><path
            style="opacity:1;fill:#2a1105;fill-opacity:1;stroke:#0d1d09;stroke-width:2.6121;stroke-linecap:square;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
            d="m 707.32101,316.00398 c 2.51618,0.16555 5.16144,-1.7626 6.35673,-3.84049 1.34385,-2.33615 -0.63959,-5.1783 -1.32432,-5.88462 -0.42805,1.94111 -1.39531,3.04154 -2.61553,3.74756 0,0 0.88744,-4.85144 -0.26486,-6.8757 -1.076,-1.89024 -3.8696,-2.67183 -5.06551,-2.72552 1.16617,1.0635 2.28144,2.62103 0.92702,3.68564 -2.19956,1.72891 -4.29599,4.64765 -3.70809,7.27836 0.51391,2.29962 3.18937,4.44995 5.69456,4.61477 z"
            id="path7"
-           sodipodi:nodetypes="ssccscsss" />
-      </g>
-    </g>
-  </g>
-</svg>
+           sodipodi:nodetypes="ssccscsss" /></g></g></g></svg>
