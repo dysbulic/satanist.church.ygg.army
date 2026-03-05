@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Black Letter';
+  src: url('Black Letter Curve.woff') format(woff);
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+}
+
 :root {
   * {
     box-sizing: border-box;
@@ -5,9 +13,15 @@
 }
 
 h1 {
+  font-family: 'Black Letter';
   text-align: center;
   font-size: 12vh;
   margin-top: 0;
+}
+
+p {
+  max-width: 65ch;
+  margin-inline: auto;
 }
 
 main {
@@ -32,4 +46,15 @@ section {
 p {
   font-size: 21pt;
   font-variant: small-caps;
+  text-align: center;
+}
+
+input {
+  border-style: none none solid none;
+}
+
+#name {
+  width: 60vw;
+  display: block;
+  margin-inline: auto;
 }
