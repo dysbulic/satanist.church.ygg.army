@@ -6,6 +6,14 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: 'Femylona';
+  src: url('Femylona.woff') format(woff);
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+}
+
 :root {
   * {
     box-sizing: border-box;
@@ -13,10 +21,10 @@
 }
 
 h1 {
-  font-family: 'Black Letter';
+  font-family: 'Femylona';
   text-align: center;
   font-size: 12vh;
-  margin-top: 0;
+  margin-top: -0.5em;
 }
 
 p {
@@ -44,9 +52,26 @@ section {
 }
 
 p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
   font-size: 21pt;
   font-variant: small-caps;
   text-align: center;
+
+  & .line {
+    display: flex;
+
+    &:nth-of-type(1) {
+      gap: 1ch;
+    }
+  }
+}
+
+label {
+  display: flex;
+  flex-direction: column;
 }
 
 input {
